@@ -12,7 +12,7 @@ from typing import Optional
 # 将下面的空字符串替换为您的API Key，例如:
 # OPENROUTER_API_KEY_HERE = "sk-or-v1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 #
-OPENROUTER_API_KEY_HERE = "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"  # ← 请在此处填写您的API Key
+OPENROUTER_API_KEY_HERE = ""  # ← 请在此处填写您的API Key
 
 # 
 # 方式2: 如果不想在代码中填写，也可以通过环境变量设置
